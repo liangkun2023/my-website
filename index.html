@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawlish 宠物美容店</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Pawlish 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path class="logo-drop" d="M31.9 9.5c10.8 0 20 8.1 21.1 18.8 1.3 12.2-8.3 22.6-20.7 22.6H15.7V31.2C15.7 19.2 20.8 9.5 31.9 9.5Z" />
+            <path class="logo-paw" d="M25.1 29.8c2.3 0 4.1-2.2 4.1-4.9s-1.8-4.9-4.1-4.9S21 22.2 21 24.9s1.8 4.9 4.1 4.9Zm13.9 0c2.3 0 4.1-2.2 4.1-4.9S41.3 20 39 20s-4.1 2.2-4.1 4.9 1.8 4.9 4.1 4.9Zm-7 2.6c-5.3 0-9.8 4.1-9.8 8.1 0 2 1.4 3.3 3.4 3.3 1.8 0 3.2-1.2 6.4-1.2 3.2 0 4.6 1.2 6.4 1.2 2 0 3.4-1.3 3.4-3.3 0-4-4.5-8.1-9.8-8.1Z" />
+            <path class="logo-comb" d="M47 39.5l8.2 8.2M54.2 40.7l-8.4 8.4" />
+          </svg>
+        </span>
+        <span>Pawlish</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#services">服务</a>
+        <a href="#studio">空间</a>
+        <a href="#location">位置</a>
+        <a href="#booking">预约</a>
+      </nav>
+      <a class="header-action magnetic" href="#booking">立即预约</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="宠物美容店首页">
+        <div class="hero-media" data-depth="0.06">
+          <img
+            src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&w=1600&q=85"
+            alt="蓬松白色小狗坐在美容台上"
+          />
+        </div>
+        <div class="hero-after" data-depth="0.04" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&w=1600&q=85"
+            alt=""
+          />
+        </div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">温柔洗护 · 造型修剪 · 皮毛护理</p>
+          <h1>
+            <span>每一次洗护</span>
+            <span>都像一次</span>
+            <span>温柔小旅行</span>
+          </h1>
+          <p>
+            面向猫咪与狗狗的预约制美容店。低噪音吹风、分区等候、独立护理台，让紧张的小朋友也能慢慢放松。
+          </p>
+          <div class="hero-actions">
+            <a class="primary magnetic" href="#booking">安排一次护理</a>
+            <a class="secondary magnetic" href="#location">查看门店位置</a>
+          </div>
+        </div>
+        <div class="grooming-reveal" aria-hidden="true">
+          <span>Hover</span>
+          <strong>焕新效果</strong>
+        </div>
+        <div class="floating-tools" aria-hidden="true">
+          <span class="tool" data-depth="0.22">✂</span>
+          <span class="tool" data-depth="0.15">✦</span>
+          <span class="tool" data-depth="0.28">◌</span>
+        </div>
+      </section>
+
+      <section class="quick-panel" aria-label="店铺亮点">
+        <div>
+          <strong>1:1</strong>
+          <span>专属美容师</span>
+        </div>
+        <div>
+          <strong>45min</strong>
+          <span>轻护理起</span>
+        </div>
+        <div>
+          <strong>0</strong>
+          <span>强制笼内等待</span>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>
+            <span>按性格与毛发状态</span>
+            <span>定制护理</span>
+          </h2>
+        </div>
+        <div class="service-grid">
+          <article class="tilt-card magnetic">
+            <img
+              src="https://images.unsplash.com/photo-1583512603806-077998240c7a?auto=format&fit=crop&w=900&q=80"
+              alt="美容后的白色小狗"
+            />
+            <div>
+              <h3>基础洗护</h3>
+              <p>温和清洁、耳眼护理、脚底毛修整、指甲打磨。</p>
+              <span>¥128 起</span>
+            </div>
+          </article>
+          <article class="tilt-card magnetic">
+            <img
+              src="https://images.unsplash.com/photo-1612536057832-2ff7ead58194?auto=format&fit=crop&w=900&q=80"
+              alt="梳理中的长毛犬"
+            />
+            <div>
+              <h3>造型修剪</h3>
+              <p>根据体型、毛量和日常打理习惯设计可持续造型。</p>
+              <span>¥198 起</span>
+            </div>
+          </article>
+          <article class="tilt-card magnetic">
+            <img
+              src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=80"
+              alt="猫咪侧脸特写"
+            />
+            <div>
+              <h3>猫咪低压护理</h3>
+              <p>预约单间、分步安抚、减少噪音刺激，适合敏感猫咪。</p>
+              <span>¥168 起</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section location-section" id="location">
+        <div class="section-heading">
+          <p class="eyebrow">Location</p>
+          <h2>
+            <span>门店位置</span>
+            <span>和到店路线</span>
+          </h2>
+        </div>
+        <div class="location-layout">
+          <div class="map-card magnetic" aria-label="Pawlish 门店地图">
+            <div class="map-grid" aria-hidden="true"></div>
+            <div class="road road-main" aria-hidden="true"></div>
+            <div class="road road-side" aria-hidden="true"></div>
+            <div class="road road-small" aria-hidden="true"></div>
+            <div class="park" aria-hidden="true">宠物友好公园</div>
+            <div class="map-marker" aria-label="Pawlish 门店标记">
+              <svg viewBox="0 0 72 88" role="img">
+                <path d="M36 84s28-26.2 28-50A28 28 0 1 0 8 34c0 23.8 28 50 28 50Z" />
+                <circle cx="27" cy="32" r="4.8" />
+                <circle cx="45" cy="32" r="4.8" />
+                <path d="M25 48c2.5-6 8-9 11-9s8.5 3 11 9c1.5 3.6-.7 6.5-4.1 6.5-2.5 0-4.1-1.4-6.9-1.4s-4.4 1.4-6.9 1.4c-3.4 0-5.6-2.9-4.1-6.5Z" />
+              </svg>
+              <span>Pawlish</span>
+            </div>
+          </div>
+          <div class="location-info">
+            <p class="eyebrow">Pawlish Studio</p>
+            <h3>上海市静安区梧桐路 88 号 1F</h3>
+            <p>靠近地铁 7 号线梧桐路站 3 号口，步行约 4 分钟。门口可短停接送，店内设宠物饮水区。</p>
+            <div class="route-list">
+              <span>地铁 4 分钟</span>
+              <span>停车 2 个临停位</span>
+              <span>周二至周日 10:00-20:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section studio" id="studio">
+        <div>
+          <p class="eyebrow">Studio</p>
+          <h2>
+            <span>透明安静</span>
+            <span>全程可见</span>
+          </h2>
+          <p>
+            洗护区与吹风区分离，空气循环系统持续运行。你可以在休息区通过玻璃窗看到整个护理过程。
+          </p>
+        </div>
+        <div class="bubble-field" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="booking-card">
+          <div>
+            <p class="eyebrow">Booking</p>
+            <h2>
+              <span>留下它的名字</span>
+              <span>预约一次温柔护理</span>
+            </h2>
+          </div>
+          <form>
+            <label>
+              宠物昵称
+              <input type="text" placeholder="比如：奶油" />
+            </label>
+            <label>
+              护理项目
+              <select>
+                <option>基础洗护</option>
+                <option>造型修剪</option>
+                <option>猫咪低压护理</option>
+                <option>皮毛深层护理</option>
+              </select>
+            </label>
+            <label>
+              预约时间
+              <input type="datetime-local" />
+            </label>
+            <button class="primary magnetic" type="button">提交预约意向</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
